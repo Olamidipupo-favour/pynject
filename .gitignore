@@ -7,3 +7,5 @@
 /src/Win32
 /src/pynject/x64
 /src/pynject/Win32
+config.bat
+node_modules
